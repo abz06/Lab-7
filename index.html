@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>CPIT405 - Lab 7</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="top-bar">
+    <div class="logo">Unsplash API</div>
+
+    <div class="search-area">
+      <input
+        type="text"
+        id="query"
+        placeholder="Search photos (e.g. Makkah, cats, cars)..."
+      />
+      <button id="xhr-btn">Search using XHR</button>
+      <button id="fetch-btn">Search using fetch (promises)</button>
+      <button id="async-btn">Search using fetch (async/await)</button>
+    </div>
+  </header>
+
+  <div id="status"></div>
+
+  <main id="results"></main>
+
+  <script src="script.js"></script>
+</body>
+</html>
